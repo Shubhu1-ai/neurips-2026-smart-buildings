@@ -1,0 +1,23 @@
+# Competition data & archives (NEVER commit)
+data/
+*.zip
+*.tar.gz
+*.parquet
+
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Credentials
+kaggle.json
+.env
+
+# IDE / OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

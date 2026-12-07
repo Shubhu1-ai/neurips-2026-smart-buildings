@@ -1,0 +1,68 @@
+{
+  "policy": "adaptive_mpc",
+  "num_scenarios": 5,
+  "mean_reward": -0.04910173258997674,
+  "mae_vs_0": 0.04910173258997674,
+  "mean_comfort_p": -0.032933960273303094,
+  "mean_energy_c": 0.08537816288102185,
+  "mean_carbon_e": 0.06132861927206105,
+  "mean_infer_ms_per_step": 0.7755467601120472,
+  "mean_sim_ms_per_step": 105.77777592060156,
+  "scenarios": [
+    {
+      "scenario": "building_train_1/atlanta_2",
+      "steps": 500,
+      "mean_reward": -0.052725599872530435,
+      "mae_vs_0": 0.052725599872530435,
+      "comfort_p": -0.043644442484743196,
+      "energy_c": 0.0746349226727034,
+      "carbon_e": 0.0580597493161913,
+      "infer_ms_per_step": 0.9444834005553275,
+      "sim_ms_per_step": 142.44046359788626
+    },
+    {
+      "scenario": "building_train_1/denver_7",
+      "steps": 500,
+      "mean_reward": -0.0016764679425396024,
+      "mae_vs_0": 0.0016764679425396024,
+      "comfort_p": -0.0015259960998228054,
+      "energy_c": 0.0027197623010724783,
+      "carbon_e": 0.0010845891454373485,
+      "infer_ms_per_step": 0.7519025974906981,
+      "sim_ms_per_step": 101.66701300558634
+    },
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "steps": 500,
+      "mean_reward": -0.05350302662943432,
+      "mae_vs_0": 0.05350302662943432,
+      "comfort_p": 0.0,
+      "energy_c": 0.11763938719267025,
+      "carbon_e": 0.14987574708210014,
+      "infer_ms_per_step": 0.7529176010284573,
+      "sim_ms_per_step": 96.05405120016076
+    },
+    {
+      "scenario": "building_train_1/phoenix_5",
+      "steps": 500,
+      "mean_reward": -0.12334074882150162,
+      "mae_vs_0": 0.12334074882150162,
+      "comfort_p": -0.10616006531647872,
+      "energy_c": 0.20669791668793186,
+      "carbon_e": 0.09152563005906995,
+      "infer_ms_per_step": 0.7743006034288555,
+      "sim_ms_per_step": 96.1651282007806
+    },
+    {
+      "scenario": "building_train_1/singapore_8",
+      "steps": 500,
+      "mean_reward": -0.01426281968387775,
+      "mae_vs_0": 0.01426281968387775,
+      "comfort_p": -0.013339297465470737,
+      "energy_c": 0.02519882555073127,
+      "carbon_e": 0.006097380757506471,
+      "infer_ms_per_step": 0.6541295980568975,
+      "sim_ms_per_step": 92.56222359859385
+    }
+  ]
+}
