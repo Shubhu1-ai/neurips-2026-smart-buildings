@@ -17,6 +17,19 @@ __pycache__/
 kaggle.json
 .env
 
+# Raw competition input / starter kit
+starter-kit/
+
+# Results, logs and kernel build output
+out/
+
+# Local tool caches
+.pythons/
+.uvcache/
+
+# Logs
+*.log
+
 # IDE / OS
 .ipynb_checkpoints/
 .DS_Store
